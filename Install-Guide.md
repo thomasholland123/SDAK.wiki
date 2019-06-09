@@ -1,7 +1,7 @@
 # Install Guide
-At the moment there is only a basic, manual install however I am working on an auto install
+At the moment there is only a manual install however I am working on an auto install
 
-## Basic
+## Manual Install
 You will need to have python3.7 installed and this can be downloaded from their website [here](https://www.python.org/)
 
 This should install pip3.
