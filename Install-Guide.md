@@ -6,13 +6,21 @@ You will need to have python3.7 installed and this can be downloaded from their 
 
 This should install pip3.
 
-You will then need to install these packages using pip:
-* shelves
-*Note on shelves: should already be installed on with python3*
-* mat
-By this command:
-`pip3 install [matplotlib, numpy]`
+You will then need to have these packages using pip:
+* [shelves](https://docs.python.org/3/library/shelve.html)
 
-You will then need to download or clone this repository either by the website or in the terminal if you prefer that. 
+*Note on shelves: should already be installed with python3*
+* [matplotlib](https://matplotlib.org)
+* [numpy](https://www.numpy.org)
+
+By this command:
+
+> `pip3 install [matplotlib, numpy]`
+
+You will then need to download this repo or clone it with this command:
+
+> `git clone https://github.com/thomasholland123/SDAK.git`
+
+*(requires git to be installed)*
 
 Then continue to read the wiki for more information.
